@@ -4,26 +4,77 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YunApp Studio</title>
+<meta name="description" content="YunApp Studio: küçük, sakin ve eğlenceli mobil oyunlar. Spritzy, İnce Belli ve Fener.">
+<link rel="icon" href="img/studio.png">
 <style>
-  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f2ff;color:#2b2140}
-  main{max-width:640px;margin:0 auto;padding:56px 20px}
-  h1{font-size:32px;margin:0 0 8px}
-  p{line-height:1.6;color:#4b4060}
-  .app{background:#fff;border-radius:18px;padding:20px;margin-top:28px;box-shadow:0 6px 24px rgba(80,50,140,.08)}
-  a{color:#6b3fd1}
+  :root{--bg:#2a1460;--bg2:#4b25a8;--card:#ffffff;--ink:#21163f;--muted:#5d5278;--gold:#ffc83d;--link:#5a32c8}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#f5f1ff;line-height:1.55}
+  header{background:radial-gradient(120% 120% at 80% 0%,var(--bg2),var(--bg));color:#fff;padding:56px 20px 88px;text-align:center}
+  header img{width:112px;height:112px;border-radius:28px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  header h1{margin:18px 0 6px;font-size:36px;letter-spacing:.3px}
+  header h1 span{color:var(--gold)}
+  header p{margin:0 auto;max-width:520px;color:#ddd3ff;font-size:17px}
+  main{max-width:760px;margin:-56px auto 0;padding:0 16px 48px}
+  .app{display:flex;gap:20px;align-items:flex-start;background:var(--card);border-radius:22px;padding:22px;margin-bottom:18px;box-shadow:0 8px 28px rgba(60,30,130,.10)}
+  .app img{width:96px;height:96px;border-radius:22px;flex:none}
+  .app h2{margin:2px 0 4px;font-size:21px}
+  .app p{margin:0 0 12px;color:var(--muted)}
+  .badge{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;margin-left:6px;vertical-align:middle}
+  .live{background:#e4f8ea;color:#17703a}
+  .soon{background:#fff4cf;color:#8a6200}
+  .links{display:flex;flex-wrap:wrap;gap:8px}
+  .links a{font-size:14px;text-decoration:none;padding:8px 14px;border-radius:12px;background:#f1ecff;color:var(--link);font-weight:600}
+  .links a.play{background:var(--gold);color:#2a1460}
+  footer{text-align:center;color:var(--muted);font-size:14px;padding:8px 16px 40px}
+  footer a{color:var(--link)}
+  @media (max-width:520px){.app{flex-direction:column}.app img{width:80px;height:80px}header h1{font-size:30px}}
 </style>
 </head>
 <body>
+<header>
+  <img src="img/studio.png" alt="YunApp Studio logosu">
+  <h1>YunApp <span>Studio</span></h1>
+  <p>Küçük, sakin ve eğlenceli mobil oyunlar. Kısa molalar için, İstanbul'dan sevgiyle.</p>
+</header>
 <main>
-  <h1>YunApp Studio</h1>
-  <p>Küçük, sakin ve eğlenceli mobil oyunlar ve uygulamalar.</p>
-  <div class="app">
-    <h2>Oda Parfümü | SimpleSpray</h2>
-    <p>Dokun, pşşt! Saate göre değişen odanda 6 farklı kokuyla rahatla.</p>
-    <p><a href="https://play.google.com/store/apps/details?id=com.YunAppStudio.SimpleSprayGame">Google Play'de aç</a> ·
-       <a href="https://docs.google.com/document/d/11qDKt2UbCzLSEPNFFgzcAmczYYO6GJKoi32HCj9WzNQ/edit?usp=sharing">Gizlilik politikası</a></p>
-  </div>
-  <p style="margin-top:32px">İletişim: <a href="mailto:yunappstudio@gmail.com">yunappstudio@gmail.com</a></p>
+  <section class="app">
+    <img src="img/spritzy.png" alt="Spritzy ikonu">
+    <div>
+      <h2>Spritzy: Oda Spreyi ASMR <span class="badge live">Google Play'de</span></h2>
+      <p>Dokun, pşşt! Saate göre değişen odanda 6 farklı kokuyla rahatla.</p>
+      <div class="links">
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.YunAppStudio.SimpleSprayGame">Google Play'de aç</a>
+        <a href="https://docs.google.com/document/d/11qDKt2UbCzLSEPNFFgzcAmczYYO6GJKoi32HCj9WzNQ/edit?usp=sharing">Gizlilik politikası</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="app">
+    <img src="img/incebelli.png" alt="İnce Belli ikonu">
+    <div>
+      <h2>İnce Belli: Çay Ocağı <span class="badge soon">Yakında</span></h2>
+      <p>Demi ve suyu ayarla, ince belli bardağı tavşan kanı çayla tam çizgisinden doldur. Müşterileri memnun et, bahşişlerle yeni bardaklar aç.</p>
+      <div class="links">
+        <a href="incebelli/privacy.html">Gizlilik politikası</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="app">
+    <img src="img/fener.png" alt="Fener ikonu">
+    <div>
+      <h2>Fener: Işık Bulmacası <span class="badge soon">Yakında</span></h2>
+      <p>Aynaları çevir, ışığı yönlendir, İstanbul gecesinde bütün fenerleri yak. 5 mahalle, 200 bölüm, prizmalar ve renkli ışıklar.</p>
+      <div class="links">
+        <a href="fener/privacy.html">Gizlilik politikası</a>
+      </div>
+    </div>
+  </section>
 </main>
+<footer>
+  İletişim: <a href="mailto:yunappstudio@gmail.com">yunappstudio@gmail.com</a><br>
+  © 2026 YunApp Studio
+</footer>
 </body>
 </html>
